@@ -34,7 +34,7 @@ docker compose up --build
 
 Then open:
 - Frontend: http://localhost:8501
-- API Docs: http://localhost:8000/docs
+- API Docs: http://localhost:8001/docs
 
 To stop everything:
 ```bash
